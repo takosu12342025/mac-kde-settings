@@ -20,7 +20,7 @@ sudo apt install python3-gi gir1.2-gtk-4.0 gir1.2-adw-1
 ```
 dnf
 ```bash
-sudo dnf install python3-gobject gtk4 lbash install.sh --uninstallibadwaita
+sudo dnf install python3-gobject gtk4 libadwaita
 ```
 インストール方法
 ```bash
