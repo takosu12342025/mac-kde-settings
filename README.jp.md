@@ -44,7 +44,7 @@ bash install.sh --uninstall
 # 注意
 このアプリはAIを使用して作られています
 
-# GNOME-KDE
+# GNOME
 新バージョンでGNOMEにも対応しました！\
 もしできないのなら
 ```bash
