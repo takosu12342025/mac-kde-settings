@@ -44,7 +44,7 @@ Required runtime and UI libraries (the application will not launch without these
 This app was created using AI.\
 It was translated using Google Translate.\
 
-# GNOME-KDE
+# GNOME
 The new version now supports GNOME!\
 If it doesn't work, please run the following:
 ```bash
